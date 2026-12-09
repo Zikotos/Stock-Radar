@@ -51,6 +51,23 @@ body.landing>:not(#landing):not(#tabs):not(footer):not(script):not(style){displa
 .lbottom{text-align:center}
 .lbottom .cta{margin-top:0}
 </style>
+
+<style>
+#tabs{position:relative;display:flex;gap:6px;background:#fff;border:var(--b);border-radius:16px;padding:6px;box-shadow:var(--sh-s)}
+#tabs a{position:relative;z-index:1;padding:8px 20px;border-radius:11px;font-weight:700;border:2px solid transparent;transition:background-color .15s,transform .15s var(--ease)}
+#tabs a:hover{background:var(--soft);border-color:var(--ink)}
+#tabs a.on,#tabs a.on:hover{background:transparent;border-color:transparent}
+#pill{position:absolute;left:0;top:0;z-index:0;width:0;height:0;border:2px solid var(--ink);border-radius:11px;background:var(--c);box-shadow:2px 2px 0 var(--ink);pointer-events:none;transition:transform .6s cubic-bezier(.34,1.56,.64,1),width .6s cubic-bezier(.34,1.56,.64,1),height .3s,background-color .45s}
+body[data-tab="home"]{--c:#ffd23f}
+.box{width:100%;max-width:1000px;background:#fff;border:var(--b);border-radius:24px;box-shadow:8px 8px 0 var(--ink);padding:28px}
+.hero{text-align:center}
+.hero .tag{display:inline-block;font:700 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--c);border:2px solid var(--ink);border-radius:999px;padding:4px 12px;margin-bottom:12px}
+.hero h1{font-size:clamp(34px,6vw,54px);line-height:1;letter-spacing:-.03em}
+.hero h1::after{content:"";display:block;width:4.5rem;height:.7rem;margin:.8rem auto 0;background:var(--c);border:var(--b);border-radius:99px}
+.hero p{font:400 14px var(--mono);color:var(--muted);margin-top:12px}
+#status{display:inline-block;margin-top:16px;font:400 12px var(--mono);border:2px dashed var(--ink);border-radius:12px;padding:8px 12px;background:var(--soft)}
+</style>
+<nav id="tabs"><i id="pill"></i><a href="#home" data-t="home">Home</a><a href="#news" data-t="news">News</a><a href="#live" data-t="live">Live</a><a href="#sources" data-t="sources">Sources</a></nav>
 <section id="landing">
   <div class="box lhero">
     <img id="llogo" alt="Stock Radar logo">
@@ -74,22 +91,6 @@ body.landing>:not(#landing):not(#tabs):not(footer):not(script):not(style){displa
   </div>
 </section>
 
-<style>
-#tabs{position:relative;display:flex;gap:6px;background:#fff;border:var(--b);border-radius:16px;padding:6px;box-shadow:var(--sh-s)}
-#tabs a{position:relative;z-index:1;padding:8px 20px;border-radius:11px;font-weight:700;border:2px solid transparent;transition:background-color .15s,transform .15s var(--ease)}
-#tabs a:hover{background:var(--soft);border-color:var(--ink)}
-#tabs a.on,#tabs a.on:hover{background:transparent;border-color:transparent}
-#pill{position:absolute;left:0;top:0;z-index:0;width:0;height:0;border:2px solid var(--ink);border-radius:11px;background:var(--c);box-shadow:2px 2px 0 var(--ink);pointer-events:none;transition:transform .6s cubic-bezier(.34,1.56,.64,1),width .6s cubic-bezier(.34,1.56,.64,1),height .3s,background-color .45s}
-body[data-tab="home"]{--c:#ffd23f}
-.box{width:100%;max-width:1000px;background:#fff;border:var(--b);border-radius:24px;box-shadow:8px 8px 0 var(--ink);padding:28px}
-.hero{text-align:center}
-.hero .tag{display:inline-block;font:700 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--c);border:2px solid var(--ink);border-radius:999px;padding:4px 12px;margin-bottom:12px}
-.hero h1{font-size:clamp(34px,6vw,54px);line-height:1;letter-spacing:-.03em}
-.hero h1::after{content:"";display:block;width:4.5rem;height:.7rem;margin:.8rem auto 0;background:var(--c);border:var(--b);border-radius:99px}
-.hero p{font:400 14px var(--mono);color:var(--muted);margin-top:12px}
-#status{display:inline-block;margin-top:16px;font:400 12px var(--mono);border:2px dashed var(--ink);border-radius:12px;padding:8px 12px;background:var(--soft)}
-</style>
-<nav id="tabs"><i id="pill"></i><a href="#home" data-t="home">Home</a><a href="#news" data-t="news">News</a><a href="#live" data-t="live">Live</a><a href="#sources" data-t="sources">Sources</a></nav>
 
 <main class="box hero">
   <span class="tag">Stocks only · no crypto</span>
