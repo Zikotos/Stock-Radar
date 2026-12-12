@@ -241,6 +241,107 @@ footer{max-width:1000px;text-align:center;font:400 12px var(--mono);color:var(--
 </style>
 <footer>For information only. Not investment advice. Always do your own research.</footer>
 
+<style id="mobile-fit">
+/* ===== Phone sizes only: same style, same layout idea ===== */
+@media (max-width:640px){
+  body{padding:14px 12px calc(88px + env(safe-area-inset-bottom));gap:14px;overflow-x:hidden}
+  .box{padding:18px 16px;border-radius:20px;box-shadow:5px 5px 0 var(--ink)}
+  #landing,.pane{min-width:0}
+
+  /* bottom menu: centred, four equal buttons */
+  #tabs{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));transform:none;max-width:420px;margin:0 auto;gap:4px;padding:5px}
+  #tabs a{flex:1;min-width:0;padding:9px 0;text-align:center;font-size:14px}
+
+  /* page header */
+  .hero .tag{font-size:10px;padding:3px 10px;margin-bottom:8px}
+  .hero h1{font-size:30px}
+  .hero h1::after{width:3.5rem;height:.55rem;margin-top:.5rem}
+  .hero p{font-size:12px;margin-top:8px}
+  #status{margin-top:10px;font-size:11px;padding:6px 10px}
+
+  /* home */
+  #landing{gap:14px}
+  .lhero{padding:24px 16px 22px}
+  .lhero img{width:76px;height:76px;margin-bottom:10px}
+  .lhero h1{font-size:36px}
+  .lhero h1::after{width:4rem;height:.6rem;margin-top:.6rem}
+  .lhero p{font-size:13px;margin-top:12px}
+  .cta{margin-top:18px;font-size:15px;padding:13px 22px}
+  .stats{gap:6px;margin-top:16px}
+  .stats span{font-size:11px;padding:4px 10px}
+  .ft{font-size:22px}
+  .fsub{font-size:12px;margin-top:-8px}
+  .feats{grid-template-columns:minmax(0,1fr);gap:12px}
+  .feat{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:12px;row-gap:4px;padding:14px;border-radius:16px;box-shadow:var(--sh-s);align-content:start}
+  .feat .ic{grid-row:1/3;width:40px;height:40px;border-radius:12px}
+  .feat .ic svg{width:21px;height:21px}
+  .feat h3{font-size:16px;margin:0}
+  .feat p{font-size:13px}
+
+  /* news: slideshow fits the screen */
+  .car{width:100%;aspect-ratio:auto;height:clamp(210px,58vw,290px);min-height:0;margin-bottom:16px;border-radius:20px;box-shadow:5px 5px 0 var(--ink)}
+  .cap{padding:40px 14px 30px}
+  .cap h2{font-size:18px;margin-top:8px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .nv{width:34px;height:34px;top:36%}
+  .nv svg{width:17px;height:17px}
+  #prev{left:8px}#next{right:8px}
+  .dots{bottom:11px;gap:6px}
+  .dots button{width:9px;height:9px}
+  .dots button.on{width:20px}
+  .slide img.logo{width:72px;height:72px;top:16px;left:calc(50% - 36px);padding:10px;border-radius:16px}
+
+  /* search and filters */
+  .search{gap:8px}
+  .search input{padding:11px 12px;border-radius:12px}
+  .search input::placeholder{font-size:12px}
+  .btn{font-size:13px;padding:11px 14px;border-radius:12px}
+  .viewbar{margin-bottom:10px}
+  .menu{min-width:0;width:min(300px,calc(100vw - 30px))}
+  .menu button{font-size:15px;padding:9px 12px}
+  .countries{gap:6px}
+  .countries button{font-size:11px;padding:6px 9px}
+  .count{margin-bottom:12px}
+
+  /* news cards */
+  .grid{grid-template-columns:minmax(0,1fr);gap:14px}
+  .card{padding:12px;gap:8px;border-radius:16px;box-shadow:var(--sh-s)}
+  .card h3{font-size:17px}
+  .card p{font-size:13px;-webkit-line-clamp:2;line-clamp:2}
+  .thumb{aspect-ratio:2/1}
+  .thumb.logo{padding:16px}
+  .meta{font-size:11px}
+  .meta .pill{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .meta .when{white-space:nowrap}
+  .card.sk{min-height:250px}
+  .more{margin-top:16px}
+
+  /* live: buttons side by side under the channel name */
+  .sec-t{font-size:21px}
+  .sec-s{font-size:12px;margin-bottom:12px}
+  .card.live{display:grid;grid-template-columns:14px minmax(0,1fr);gap:10px}
+  .card.live b{font-size:16px}
+  .card.live small{font-size:11px}
+  .card.live .acts{grid-column:1/-1;flex-direction:row;margin:0}
+  .card.live .go{flex:1;margin:0;text-align:center;padding:8px 4px;font-size:11px}
+
+  /* sources: two per row */
+  #srcs{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  #srcs .card{justify-content:space-between}
+  #srcs .card h3{font-size:14px;overflow-wrap:anywhere}
+  #srcs .meta{margin:0}
+
+  footer{font-size:11px}
+}
+/* phone held sideways */
+@media (max-height:520px) and (min-width:641px) and (pointer:coarse){
+  .car{aspect-ratio:auto;height:240px;min-height:0}
+  .hero{padding:14px}
+  .hero h1{font-size:30px}
+  .hero p,.hero h1::after{display:none}
+  #tabs{bottom:8px;padding:4px}
+  #tabs a{padding:6px 14px}
+}
+</style>
 <script>
 const GN=q=>"https://news.google.com/rss/search?q="+encodeURIComponent(q)+"&hl=en-US&gl=US&ceid=US:en";
 const FEEDS=[
