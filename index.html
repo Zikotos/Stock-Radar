@@ -67,6 +67,23 @@ body[data-tab="home"]{--c:#ffd23f}
 .hero p{font:400 14px var(--mono);color:var(--muted);margin-top:12px}
 #status{display:inline-block;margin-top:16px;font:400 12px var(--mono);border:2px dashed var(--ink);border-radius:12px;padding:8px 12px;background:var(--soft)}
 </style>
+<style id="ic-gradient">
+.feat:nth-child(1) .ic{background:#ffe27a}
+.feat:nth-child(2) .ic{background:#ffda6c}
+.feat:nth-child(3) .ic{background:#ffd15e}
+.feat:nth-child(4) .ic{background:#ffc950}
+.feat:nth-child(5) .ic{background:#ffc042}
+.feat:nth-child(6) .ic{background:#ffb834}
+.feat:nth-child(7) .ic{background:#ffb026}
+.feat:nth-child(8) .ic{background:#ffa718}
+.feat:nth-child(9) .ic{background:#ff9f0a}
+</style>
+<style id="tab-gradient">
+body[data-tab="home"]{--c:#ffb81c}body[data-tab="news"]{--c:#ffd23f}body[data-tab="live"]{--c:#ffe27a}body[data-tab="sources"]{--c:#ffeda5}
+#tabs a{background:transparent;border-color:transparent}
+#tabs a:hover{background:var(--soft);border-color:var(--ink)}
+#tabs a.on,#tabs a.on:hover{background:transparent;border-color:transparent}
+</style>
 <style id="nav-side">
 /* menu moved: vertical rail on the left (desktop), floating bar at the bottom (small screens) */
 #tabs{position:fixed;left:18px;top:50%;transform:translateY(-50%);z-index:30;flex-direction:column;gap:6px;margin:0}
