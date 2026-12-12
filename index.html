@@ -67,6 +67,17 @@ body[data-tab="home"]{--c:#ffd23f}
 .hero p{font:400 14px var(--mono);color:var(--muted);margin-top:12px}
 #status{display:inline-block;margin-top:16px;font:400 12px var(--mono);border:2px dashed var(--ink);border-radius:12px;padding:8px 12px;background:var(--soft)}
 </style>
+<style id="nav-side">
+/* menu moved: vertical rail on the left (desktop), floating bar at the bottom (small screens) */
+#tabs{position:fixed;left:18px;top:50%;transform:translateY(-50%);z-index:30;flex-direction:column;gap:6px;margin:0}
+#tabs a{padding:10px 18px;text-align:left}
+@media (max-width:1240px){
+  body{padding-bottom:96px}
+  #tabs{left:50%;top:auto;bottom:14px;transform:translateX(-50%);flex-direction:row;max-width:calc(100vw - 16px)}
+  #tabs a{padding:8px 14px;text-align:center}
+}
+@media (max-width:420px){#tabs a{padding:8px 10px;font-size:14px}}
+</style>
 <nav id="tabs"><i id="pill"></i><a href="#home" data-t="home">Home</a><a href="#news" data-t="news">News</a><a href="#live" data-t="live">Live</a><a href="#sources" data-t="sources">Sources</a></nav>
 <section id="landing">
   <div class="box lhero">
